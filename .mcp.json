@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mysql": {
+      "command": "bash",
+      "args": [
+        "-c",
+        "exec uv --directory \"${MYSQL_MCP_DIR:-$HOME/src/mysql-mcp-server}\" run mysql-mcp"
+      ],
+      "env": { "MYSQL_MCP_ROW_LIMIT": "200" }
+    }
+  }
+}

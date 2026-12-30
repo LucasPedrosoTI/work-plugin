@@ -1,0 +1,11 @@
+{
+  "name": "work-local",
+  "owner": { "name": "Lucas Pedroso Santos" },
+  "plugins": [
+    {
+      "name": "work",
+      "source": "./",
+      "description": "Commands and skills for day-to-day software work: commits, issues, merge requests, and end-to-end issue delivery"
+    }
+  ]
+}
